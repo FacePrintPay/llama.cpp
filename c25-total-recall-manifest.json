@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/llama.cpp",
+  "stack": [
+    ".cpp(486)",
+    ".svelte(236)",
+    ".h(215)",
+    ".ts(202)"
+  ],
+  "what_it_does": "Sovereign AI \u2014 llama.cpp | Constellation-25",
+  "file_count": 2588,
+  "gh_pages_url": "https://faceprintpay.github.io/llama.cpp/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/repo_chain/llama.cpp/AGENTS.md",
+    "recovered://ALL-FILES/termux_home/repo_chain/llama.cpp/CLAUDE.md",
+    "recovered://ALL-FILES/termux_home/repo_chain/llama.cpp/CONTRIBUTING.md",
+    "recovered://ALL-FILES/termux_home/repo_chain/llama.cpp/INDEX_DISCOVERY.md",
+    "recovered://ALL-FILES/termux_home/repo_chain/llama.cpp/README.md",
+    "recovered://ALL-FILES/termux_home/repo_chain/llama.cpp/SECURITY.md",
+    "recovered://ALL-FILES/termux_home/repo_chain/llama.cpp/.github/pull_request_template.md",
+    "recovered://ALL-FILES/termux_home/repo_chain/llama.cpp/benches/dgx-spark/dgx-spark.md",
+    "recovered://ALL-FILES/termux_home/repo_chain/llama.cpp/benches/mac-m2-ultra/mac-m2-ultra.md",
+    "recovered://ALL-FILES/termux_home/repo_chain/llama.cpp/benches/nemotron/nemotron-dgx-spark.md"
+  ],
+  "synced_at": "2026-12-21T21:24:20.584689"
+}
